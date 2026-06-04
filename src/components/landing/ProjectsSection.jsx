@@ -4,12 +4,12 @@ import { motion } from 'framer-motion';
 import { ArrowUpRight } from 'lucide-react';
 
 const projectImages = [
-  'https://media.base44.com/images/public/6a1fc04c407947a31d9f09c7/40d32a701_generated_881b200e.png',
-  'https://media.base44.com/images/public/6a1fc04c407947a31d9f09c7/838d7fa8e_generated_ef852527.png',
-  'https://media.base44.com/images/public/6a1fc04c407947a31d9f09c7/3f8d03194_generated_e4dc5c78.png',
-  'https://media.base44.com/images/public/6a1fc04c407947a31d9f09c7/8b7903624_generated_74fa93b1.png',
-  'https://media.base44.com/images/public/6a1fc04c407947a31d9f09c7/40d32a701_generated_881b200e.png',
-  'https://media.base44.com/images/public/6a1fc04c407947a31d9f09c7/838d7fa8e_generated_ef852527.png',
+  '/images/40d32a701_generated_881b200e.png',
+  '/images/838d7fa8e_generated_ef852527.png',
+  '/images/3f8d03194_generated_e4dc5c78.png',
+  '/images/8b7903624_generated_74fa93b1.png',
+  '/images/40d32a701_generated_881b200e.png',
+  '/images/838d7fa8e_generated_ef852527.png',
 ];
 
 export default function ProjectsSection() {

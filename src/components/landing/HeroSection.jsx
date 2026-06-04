@@ -3,7 +3,7 @@ import { useLang } from '@/lib/i18n';
 import { motion } from 'framer-motion';
 import { ArrowDown } from 'lucide-react';
 
-const HERO_IMG = 'https://media.base44.com/images/public/6a1fc04c407947a31d9f09c7/73ddd35d8_generated_3d9cf00d.png';
+const HERO_IMG = '/images/73ddd35d8_generated_3d9cf00d.png';
 
 const containerVariants = {
   hidden: {},

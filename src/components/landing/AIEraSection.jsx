@@ -4,16 +4,16 @@ import { motion } from 'framer-motion';
 
 // Full lockup logos (icon + wordmark together)
 const AI_TOOLS = [
-  { name: 'ChatGPT',    logo: 'https://media.base44.com/images/public/6a1fc04c407947a31d9f09c7/b1f24231c_image.png' },
-  { name: 'Claude',     logo: 'https://media.base44.com/images/public/6a1fc04c407947a31d9f09c7/e1a47a8e6_image.png' },
-  { name: 'Midjourney', logo: 'https://media.base44.com/images/public/6a1fc04c407947a31d9f09c7/d0124966f_image.png' },
-  { name: 'Cursor',     logo: 'https://media.base44.com/images/public/6a1fc04c407947a31d9f09c7/b168e53e8_image.png' },
-  { name: 'Perplexity', logo: 'https://media.base44.com/images/public/6a1fc04c407947a31d9f09c7/11ffea278_image.png' },
-  { name: 'Runway',     logo: 'https://media.base44.com/images/public/6a1fc04c407947a31d9f09c7/970ae9507_image.png' },
-  { name: 'Zapier',     logo: 'https://media.base44.com/images/public/6a1fc04c407947a31d9f09c7/6138e3686_image.png' },
-  { name: 'Notion',     logo: 'https://media.base44.com/images/public/6a1fc04c407947a31d9f09c7/82fa61505_image.png' },
-  { name: 'n8n',        logo: 'https://media.base44.com/images/public/6a1fc04c407947a31d9f09c7/94cbf8a9a_image.png' },
-  { name: 'Mixpanel',   logo: 'https://media.base44.com/images/public/6a1fc04c407947a31d9f09c7/bd8ef1711_image.png' },
+  { name: 'ChatGPT',    logo: '/images/b1f24231c_image.png' },
+  { name: 'Claude',     logo: '/images/e1a47a8e6_image.png' },
+  { name: 'Midjourney', logo: '/images/d0124966f_image.png' },
+  { name: 'Cursor',     logo: '/images/b168e53e8_image.png' },
+  { name: 'Perplexity', logo: '/images/11ffea278_image.png' },
+  { name: 'Runway',     logo: '/images/970ae9507_image.png' },
+  { name: 'Zapier',     logo: '/images/6138e3686_image.png' },
+  { name: 'Notion',     logo: '/images/82fa61505_image.png' },
+  { name: 'n8n',        logo: '/images/94cbf8a9a_image.png' },
+  { name: 'Mixpanel',   logo: '/images/bd8ef1711_image.png' },
 ];
 
 export default function AIEraSection() {
